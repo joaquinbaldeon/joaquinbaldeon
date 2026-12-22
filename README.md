@@ -9,7 +9,7 @@ Building BytePath and exploring algorithms, AI/ML, and software engineering.
 
 - Student interested in Computer Science
 - Focused on C++ and Competitive Programming
-- Building [BytePath](https://github.com/joaquinbaldeon/bytepath)
+- Built [BytePath](https://github.com/joaquinbaldeon/bytepath)
 - Currently exploring Software Engineering
 - Interested in algorithms, AI/ML, DevOps & MLOps
 - I use Arch btw
