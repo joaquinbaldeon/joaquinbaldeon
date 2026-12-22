@@ -1,7 +1,7 @@
 # Hello, I'm Joaquin.
 
 C++ & Competitive Programming student from Peru 🇵🇪  
-Built BytePath and exploring algorithms, AI/ML, and software engineering.
+Building projects, exploring algorithms, AI/ML, and software engineering.
 
 ---
 
