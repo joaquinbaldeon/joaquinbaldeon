@@ -9,16 +9,16 @@ Building projects, exploring algorithms, AI/ML, and software engineering.
 
 - Student interested in Computer Science
 - Focused on C++ and Competitive Programming
-- Built [BytePath](https://github.com/joaquinbaldeon/bytepath)
+- Creator of [BytePath](https://github.com/joaquinbaldeon/bytepath)
 - Currently exploring Software Engineering
-- Interested in algorithms, AI/ML, DevOps & MLOps
-- I use Arch btw
-- Now working on a chemistry learning mobile app.
+- Exploring Artificial Intelligence, Machine Learning, and Computer Vision
+- Interested in DevOps and MLOps
+- Now working on a chemistry learning mobile app
 
 ## Languages & Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,python,java,rust,git,github,linux" />
+  <img src="https://skillicons.dev/icons?i=cpp,python,rust,git,github,linux" />
 </p>
 
 ## Featured Project
